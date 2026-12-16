@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats. 640 commits, 38 PRs, 12 issues, 21 stars, 18 repos (sample data)"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Most used languages. PHP 42%, Python 21%, TypeScript 16%, Astro 9%, JavaScript 7%, Other 5% (sample data)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats. 337 commits, 20 PRs, 14 issues, 10 stars, 28 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Most used languages. PHP 26%, Vue 19%, TypeScript 17%, Blade 13%, Java 6%, Other 19%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions and streaks. 1,091 contributions in the last year. Current streak 1 days, longest streak 7 days. (sample data)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions and streaks. 194 contributions in the last year. Current streak 1 days, longest streak 4 days."></picture>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://podyum.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Podyum. Gamified sales platform with goal campaigns, a live leaderboard and a TV panel. Private repo. Tags: saas, gamification, sales."></picture></a>
+  <a href="https://podyum.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Podyum. Gamified sales platform with goal campaigns, a live leaderboard and a TV panel. Language: Spring Boot. Tags: saas, gamification, sales."></picture></a>
   <a href="https://github.com/VitorPaloco/delainventory"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Delainventory. GLPI plugin for managing inventories, keeping audit logs and printing Zebra labels. Language: PHP. Tags: glpi, inventory, zpl."></picture></a>
 </p>
 <p align="center">
