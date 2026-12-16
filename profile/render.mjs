@@ -5,54 +5,25 @@ import { fileURLToPath } from 'node:url';
 import { makeTheme } from './lib/card.mjs';
 import * as cards from './lib/cards.mjs';
 import { icon } from './lib/assets.mjs';
-import { rng, esc } from './lib/util.mjs';
+import { esc } from './lib/util.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
 const cfg = JSON.parse(readFileSync(join(here, 'config.json'), 'utf8'));
 const outDir = join(here, 'cards');
 
-/* ---------- Data: fetched, or clearly-labelled sample data ---------- */
-
-function sampleData() {
-  const rand = rng('sample-calendar');
-  const days = [];
-  const end = new Date();
-  end.setUTCHours(0, 0, 0, 0);
-  for (let i = 364; i >= 0; i--) {
-    const d = new Date(end.getTime() - i * 86400000);
-    const weekend = d.getUTCDay() % 6 === 0;
-    const r = rand();
-    const count = r < (weekend ? 0.7 : 0.25) ? 0 : Math.floor(rand() * (weekend ? 3 : 10)) + 1;
-    days.push({ date: d.toISOString().slice(0, 10), count });
-  }
-  const max = Math.max(...days.map((d) => d.count));
-  days.forEach((d) => (d.level = d.count === 0 ? 0 : Math.min(4, Math.ceil((d.count / max) * 4))));
-  return {
-    sample: true,
-    totals: { commits: 640, prs: 38, issues: 12, stars: 21, repos: 18, followers: 30 },
-    calendar: { total: days.reduce((a, d) => a + d.count, 0), days },
-    languages: [
-      { name: 'PHP', size: 420 },
-      { name: 'Python', size: 210 },
-      { name: 'TypeScript', size: 160 },
-      { name: 'Astro', size: 90 },
-      { name: 'JavaScript', size: 70 },
-      { name: 'CSS', size: 30 },
-      { name: 'Shell', size: 20 },
-    ],
-  };
-}
+/* ---------- Data: only real, fetched data. No fallback. ---------- */
 
 const dataFile = join(here, 'data', 'github.json');
-let data;
-if (existsSync(dataFile)) {
-  data = { sample: false, ...JSON.parse(readFileSync(dataFile, 'utf8')) };
-  console.log(`render: using ${relative(root, dataFile)} (fetched ${data.fetchedAt})`);
-} else {
-  data = sampleData();
-  console.log('render: no fetched data, using SAMPLE data (cards are labelled "Sample data")');
+if (!existsSync(dataFile)) {
+  console.error(
+    `render: ${relative(root, dataFile)} not found. Run fetch.mjs with GITHUB_TOKEN first ` +
+      '(e.g. GITHUB_TOKEN=... npm run build). Nothing was changed.',
+  );
+  process.exit(1);
 }
+const data = JSON.parse(readFileSync(dataFile, 'utf8'));
+console.log(`render: using ${relative(root, dataFile)} (fetched ${data.fetchedAt})`);
 
 /* ---------- Icons check ---------- */
 

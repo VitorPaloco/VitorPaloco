@@ -201,11 +201,10 @@ export function stats(data, t) {
     h: 420,
     theme: t,
     title: 'GitHub stats',
-    desc: items.map(([k, v]) => `${fmtNum(v)} ${k}`).join(', ') + (data.sample ? ' (sample data)' : ''),
+    desc: items.map(([k, v]) => `${fmtNum(v)} ${k}`).join(', '),
   });
   const A = c.anim;
   c.add(c.heading(32, 52, 'stats', 'all time'));
-  if (data.sample) c.add(c.sampleChip());
 
   const maxRows = 9;
   const blk = 22;
@@ -257,11 +256,10 @@ export function languages(data, cfg, t) {
     h: 420,
     theme: t,
     title: 'Most used languages',
-    desc: shown.map((l, i) => `${l.name} ${pcts[i]}%`).join(', ') + (data.sample ? ' (sample data)' : ''),
+    desc: shown.map((l, i) => `${l.name} ${pcts[i]}%`).join(', '),
   });
   const A = c.anim;
   c.add(c.heading(32, 52, 'languages', 'by code size'));
-  if (data.sample) c.add(c.sampleChip());
 
   const strong = t.mode === 'light' ? [t.levels[4], t.levels[3], t.levels[2], t.levels[1]] : [t.levels[4], t.levels[3], t.levels[2], t.levels[1]];
   const named = shown.filter((l) => !l.other).length;
@@ -334,12 +332,10 @@ export function streak(data, t) {
     theme: t,
     title: 'Contributions and streaks',
     desc:
-      `${fmtNum(total)} contributions in the last year. Current streak ${st.current.len} days, longest streak ${st.longest.len} days.` +
-      (data.sample ? ' (sample data)' : ''),
+      `${fmtNum(total)} contributions in the last year. Current streak ${st.current.len} days, longest streak ${st.longest.len} days.`,
   });
   const A = c.anim;
   c.add(c.heading(40, 52, 'contributions', 'last 12 months'));
-  if (data.sample) c.add(c.sampleChip());
 
   const cell = 15;
   const sq = 12;

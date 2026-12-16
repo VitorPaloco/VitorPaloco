@@ -1,5 +1,6 @@
 // Reads public GitHub data for the profile cards and saves it to profile/data/github.json.
-// Needs GITHUB_TOKEN. Without it, prints a note and exits cleanly (render.mjs then uses sample data).
+// Needs GITHUB_TOKEN. Without it, prints a note and exits cleanly; render.mjs then refuses to run,
+// so cards are only ever drawn from real data.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +10,7 @@ const cfg = JSON.parse(readFileSync(join(here, 'config.json'), 'utf8'));
 const token = process.env.GITHUB_TOKEN;
 
 if (!token) {
-  console.log('fetch: GITHUB_TOKEN is not set, skipping. render.mjs will use sample data.');
+  console.log('fetch: GITHUB_TOKEN is not set, skipping. render.mjs needs fetched data, so set the token to render.');
   process.exit(0);
 }
 

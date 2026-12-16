@@ -56,19 +56,6 @@ export class Card {
     return out;
   }
 
-  /** Small "Sample data" chip in the top-right corner. */
-  sampleChip() {
-    const t = this.theme;
-    const label = 'Sample data';
-    const w = label.length * 7.2 + 20;
-    const x = this.w - 24 - w;
-    return `<g>${this.rect(x, 22, w, 24, 'none', { rx: 4, extra: ` stroke="${t.border}" stroke-dasharray="3 3"` })}${this.text(x + w / 2, 38, label, {
-      size: 12,
-      fill: t.muted,
-      anchor: 'middle',
-    })}</g>`;
-  }
-
   async render() {
     const t = this.theme;
     const font = await fontFace(this.chars, [...this.weights].sort());
