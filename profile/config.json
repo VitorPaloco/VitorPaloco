@@ -1,0 +1,95 @@
+{
+  "username": "VitorPaloco",
+  "name": "PALOCO",
+  "role": "Full Stack Developer · IT Analyst",
+  "location": "Londrina, Brazil",
+
+  "about": [
+    { "message": "feat: building Podyum, a gamified sales SaaS", "date": "today" },
+    { "message": "learn: studying AWS, aiming for Solutions Architect Associate", "date": "this week" },
+    { "message": "release: shipped Delainventory, an inventory plugin for GLPI", "date": "Jul 2026" },
+    { "message": "init: started my IT career at Apetit Serviços de Alimentação", "date": "2024" }
+  ],
+
+  "stack": [
+    { "name": "PHP", "icon": "php" },
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Java", "icon": "java" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "React", "icon": "react" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "SAP", "icon": "sap" },
+    { "name": "n8n", "icon": "n8n" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Astro", "icon": "astro" }
+  ],
+
+  "projects": [
+    {
+      "name": "Podyum",
+      "url": "https://podyum.com.br",
+      "description": "Gamified sales platform with goal campaigns, a live leaderboard and a TV panel.",
+      "language": "Spring Boot",
+      "tags": ["saas", "gamification", "sales"]
+    },
+    {
+      "name": "Delainventory",
+      "url": "https://github.com/VitorPaloco/delainventory",
+      "description": "GLPI plugin for managing inventories, keeping audit logs and printing Zebra labels.",
+      "language": "PHP",
+      "tags": ["glpi", "inventory", "zpl"]
+    },
+    {
+      "name": "ServiceHub FastAPI",
+      "url": "https://github.com/VitorPaloco/ServiceHub-FastAPI",
+      "description": "Web service for process tasks such as generating reports and loading data.",
+      "language": "Python",
+      "tags": ["fastapi", "automation", "reports"]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://vitorpaloco.com",
+      "description": "My responsive career site, built with Astro and Tailwind CSS.",
+      "language": "Astro",
+      "tags": ["astro", "tailwind", "portfolio"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "handle": "@vitorpalloco", "url": "https://www.instagram.com/vitorpalloco/", "icon": "instagram" },
+    { "label": "GitHub", "handle": "@VitorPaloco", "url": "https://github.com/VitorPaloco", "icon": "github" },
+    { "label": "LinkedIn", "handle": "in/vitor-paloco", "url": "https://linkedin.com/in/vitor-paloco", "icon": "linkedin" },
+    { "label": "Email", "handle": "vpaloco.contato@gmail.com", "url": "mailto:vpaloco.contato@gmail.com", "icon": "gmail" }
+  ],
+
+  "languages": {
+    "max": 6,
+    "excludeRepos": ["VitorPaloco"],
+    "excludeLanguages": []
+  },
+
+  "colors": {
+    "light": {
+      "accent": "#015172",
+      "card": "#F2F8FB",
+      "border": "#CBDDE6",
+      "text": "#06202C",
+      "muted": "#4F6B78",
+      "levels": ["#DDE8EE", "#A9CFE0", "#4E9DBF", "#015172", "#012E42"]
+    },
+    "dark": {
+      "accent": "#2BA6D9",
+      "card": "#06131A",
+      "border": "#17323F",
+      "text": "#EAF5FA",
+      "muted": "#8AA6B3",
+      "levels": ["#0E2530", "#015172", "#0A7CAB", "#2BA6D9", "#7CD3F5"]
+    }
+  }
+}

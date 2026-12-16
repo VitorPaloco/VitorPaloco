@@ -1,218 +1,46 @@
-![CMD1](./assets/cmd1.svg)
-
-## 🤔 Who am I?
-
-```php
-<?php
-
-class SoftwareEngineer
-{
-    private string $name;
-    private string $role;
-    private array $focus;
-
-    public function __construct()
-    {
-        $this->name = "Vitor Paloco";
-        $this->role = "Full Stack Developer";
-    }
-
-    public function sayHi(): void
-    {
-        echo "Thanks for dropping by, hope you find some of my work interesting.";
-    }
-}
-
-$me = new SoftwareEngineer();
-$me->sayHi();
-```
-
-## ⚙️ Technologies & Tools
-
-<p align="center"> 
-    <img src="https://github-widgetbox.vercel.app/api/skills?languages=php,python,javascript,typescript,postgresql,mysql&includeNames=true&theme=darkmode" height="200" /> &nbsp;&nbsp;&nbsp; 
-    <img src="https://github-widgetbox.vercel.app/api/skills?frameworks=laravel,django,react,vue,tailwind&includeNames=true&theme=darkmode" height="200" /> 
-</p>
-
-<br>
-
-<table width="100%" align="center">
-  <tr>
-    <th colspan="9" align="center"> Tools </th>
-  </tr>
-    
-  <tr>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/docker/default.svg" alt="Docker">
-      </a>
-      <br>
-      <strong>Docker</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/proxmox/default.svg" alt="ProxMox">
-      </a>
-      <br>
-      <strong>ProxMox</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/aws/default.svg" alt="AWS">
-      </a>
-      <br>
-      <strong>AWS</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/cloudflare/default.svg" alt="Cloudflare">
-      </a>
-      <br>
-      <strong>Cloudflare</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/porkbun/default.svg" alt="Porkbun">
-      </a>
-      <br>
-      <strong>Porkbun</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/vercel/default.svg" alt="Vercel">
-      </a>
-      <br>
-      <strong>Vercel</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/sap/default.svg" alt="SAP">
-      </a>
-      <br>
-      <strong>SAP</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/dbeaver/default.svg" alt="DBeaver">
-      </a>
-      <br>
-      <strong>DBeaver</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/n8n/default.svg" alt="n8n">
-      </a>
-      <br>
-      <strong>n8n</strong>
-    </td>
-  </tr>
-
-  <tr>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/wireguard/default.svg" alt="WireGuard">
-      </a>
-      <br>
-      <strong>WireGuard</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/truenas/default.svg" alt="TrueNAS">
-      </a>
-      <br>
-      <strong>TrueNAS</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/figma/default.svg" alt="Figma">
-      </a>
-      <br>
-      <strong>Figma</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/trello/default.svg" alt="Trello">
-      </a>
-      <br>
-      <strong>Trello</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/openai/default.svg" alt="ChatGPT">
-      </a>
-      <br>
-      <strong>ChatGPT</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/ubuntu/default.svg" alt="Ubuntu">
-      </a>
-      <br>
-      <strong>Ubuntu</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/github/dark.svg" alt="GitHub">
-      </a>
-      <br>
-      <strong>GitHub</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/postman/default.svg" alt="Postman">
-      </a>
-      <br>
-      <strong>Postman</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="#">
-        <img width="48" height="48" src="https://thesvg.org/icons/nginx/default.svg" alt="Nginx Proxy Manager">
-      </a>
-      <br>
-      <strong>Nginx</strong>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-## 📚 Learning
-
-```python
-current = {
-    "AWS": "studying",
-    "Servers & Infrastructure": "studying",
-    "Django + Python": "exploring",
-}
-
-for subject, status in current.items():
-    print(f"{subject:<25} [{status}]")
-```
-
-```text
-AWS                      [studying]
-Servers & Infrastructure [studying]
-Django + Python          [exploring]
-```
-
-<br>
-<br>
-
-![CMD2](./assets/cmd2.svg)
-
-<br>
+<!-- Generated by profile/render.mjs. Edit profile/config.json instead of this file. -->
 
 <p align="center">
-  <a href="https://linkedin.com/in/vitor-paloco">
-    <img src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Flinkedin.com%2Fin%2Fvitor-paloco&subtitle=%40vitor-paloco&size=wide" width="32%" alt="@vitor-paloco">
-  </a>
-  &nbsp;
-  <a href="https://vitorpaloco.com">
-    <img src="https://bentos.jkominovic.dev/api/v1/generic-card?icon=siGooglechrome&subtitle=https%3A%2F%2Fvitorpaloco.com&size=wide" width="32%" alt="vitorpaloco.com">
-  </a>
-  &nbsp;
-  <a href="mailto:vpaloco.contato@gmail.com">
-    <img src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=vpaloco.contato%40gmail.com&subtitle=vpaloco.contato%40gmail.com&size=wide" width="32%" alt="vpaloco.contato@gmail.com">
-  </a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-light.svg" width="100%" alt="PALOCO: Full Stack Developer · IT Analyst. The name PALOCO drawn in squares on a contribution graph. Full Stack Developer · IT Analyst, Londrina, Brazil."></picture>
 </p>
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me, as a git log. feat: building Podyum, a gamified sales SaaS (today). learn: studying AWS, aiming for Solutions Architect Associate (this week). release: shipped Delainventory, an inventory plugin for GLPI (Jul 2026). init: started my IT career at Apetit Serviços de Alimentação (2024)"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack. PHP, Laravel, Python, TypeScript, Java, Spring Boot, React, Tailwind CSS, SAP, n8n, PostgreSQL, MySQL, Docker, Linux, FastAPI, Astro"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats. 640 commits, 38 PRs, 12 issues, 21 stars, 18 repos (sample data)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Most used languages. PHP 42%, Python 21%, TypeScript 16%, Astro 9%, JavaScript 7%, Other 5% (sample data)"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions and streaks. 1,091 contributions in the last year. Current streak 1 days, longest streak 7 days. (sample data)"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects. Podyum, Delainventory, ServiceHub FastAPI, Portfolio"></picture>
+</p>
+
+<p align="center">
+  <a href="https://podyum.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Podyum. Gamified sales platform with goal campaigns, a live leaderboard and a TV panel. Private repo. Tags: saas, gamification, sales."></picture></a>
+  <a href="https://github.com/VitorPaloco/delainventory"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Delainventory. GLPI plugin for managing inventories, keeping audit logs and printing Zebra labels. Language: PHP. Tags: glpi, inventory, zpl."></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/VitorPaloco/ServiceHub-FastAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="ServiceHub FastAPI. Web service for process tasks such as generating reports and loading data. Language: Python. Tags: fastapi, automation, reports."></picture></a>
+  <a href="https://vitorpaloco.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Portfolio. My responsive career site, built with Astro and Tailwind CSS. Language: Astro. Tags: astro, tailwind, portfolio."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/vitorpalloco/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram. Instagram: @vitorpalloco"></picture></a>
+  <a href="https://github.com/VitorPaloco"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub. GitHub: @VitorPaloco"></picture></a>
+  <a href="https://linkedin.com/in/vitor-paloco"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn. LinkedIn: in/vitor-paloco"></picture></a>
+  <a href="mailto:vpaloco.contato@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email. Email: vpaloco.contato@gmail.com"></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. git push origin main: Everything up-to-date"></picture>
+</p>
